@@ -1,0 +1,12 @@
+# Pastas de build e distribuição
+/build/
+/dist/
+
+# Arquivos de especificação do PyInstaller
+*.spec
+
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
